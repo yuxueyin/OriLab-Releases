@@ -4,29 +4,30 @@
 
 # OriLab · OriginOS 个性化模块
 
-**[下载 v1.0.1 正式版 APK · 8.83 MiB](https://github.com/yuxueyin/OriLab-Releases/releases/download/v1.0.1/OriLab-1.0.1-release.apk)**　[更新日志](CHANGELOG.md)　[宣传文案与原图](PROMO.md)　[反馈问题](https://github.com/yuxueyin/OriLab-Releases/issues)
+**[下载 v1.0.3 正式版 APK · 9.36 MiB](https://github.com/yuxueyin/OriLab-Releases/releases/download/v1.0.3/OriLab-1.0.3-release.apk)**　[更新日志](CHANGELOG.md)　[宣传文案与原图](PROMO.md)　[反馈问题](https://github.com/yuxueyin/OriLab-Releases/issues)
 
-把常用开关收进一块磁贴，把电池温度放在时间下面，再让下一句歌词跟着你从锁屏走到原子岛。OriLab 是为 vivo OriginOS 设计的 LSPosed 模块，五个区域都可以按需设置。
+把常用开关收进一块磁贴，把电池温度放在时间下面，让 2×1 磁贴整块填色、滑块遮罩贴合同心圆角，再让下一句歌词和动态进度条跟着你从锁屏走到原子岛。OriLab 是为 vivo OriginOS 设计的 LSPosed 模块，七个区域都可以按需设置。
 
 | 想改哪里 | 可以这样用 |
 | --- | --- |
-| [控制中心](images/01-control-center.png) | 七合一收纳开关，左右翻页切换组合。把媒体卡缩成 2×1 或拉成 4×1，在亮度和音量滑条里直接看百分比。 |
+| [控制中心](images/01-control-center.png) | 七合一与分页组合收纳开关，自由调整磁贴与媒体卡尺寸，支持 2×1 磁贴铺满、滑块白色进度遮罩内缩、磁贴圆角、多色渐变遮罩颜色、滑条百分比与页眉图片。 |
 | [状态栏](images/02-status-bar.png) | 时间下方显示温度和功耗。通知排成两行，网速、Wi-Fi 与信号图标按习惯排序，也可单独隐藏。 |
-| [通知中心](images/03-notifications.png) | 给玻璃大时钟配上照片、动图或视频，把所在城市、天气和温度写进标题。 |
-| [锁屏](images/04-lock-screen.png) | 在黑胶唱片、唱片封套、滑出碟片和水面播放器之间挑一款。轻点切换滚动歌词，搭配耳机电量、天气和闹钟。 |
-| [原子岛](images/05-atomic-island.png) | 两行同时显示当前歌词和下一句。开启独立显示后，进入多任务等隐藏状态栏的场景时，活动中的原子岛仍可显示。 |
+| [通知中心](images/03-notifications.png) | 给玻璃大时钟配上照片、动图或视频，把所在城市、天气和温度写进标题，并同步媒体进度条样式。 |
+| [锁屏](images/04-lock-screen.png) | 黑胶唱片、唱片封套、滑出碟片和水面播放器任选。时钟玻璃覆盖时间与日期，锁屏歌词支持多套预设、光晕封面取色与实时预览，搭配耳机电量、天气和闹钟小组件。 |
+| 桌面 | 自定义桌面布局行列档位，长按拖动调整图标与文件夹大小；自定义最近任务卡片圆角、隐藏顶栏元素或清理按钮，支持长按卡片直达应用信息。 |
+| [原子岛](images/05-atomic-island.png) | 胶囊双行歌词、网易云普通歌词升级逐字与逐行扫光进度；展开卡片顶部显示实时歌词与右上角同步音谱；内置 7 款动态取色媒体进度条样式；支持独立显示。 |
+| 系统设置 | 支持更换「关于手机」顶部 OTA 卡片（视频、实况照片、图片、GIF）以及隐藏横竖屏切换时悬浮出现的旋转建议按钮。 |
 
 ## 安装与启用
 
 面向 **vivo OriginOS 7**。最低安装要求为 Android 16（API 36），需要支持 **libxposed API 102** 的 LSPosed 环境。不同系统构建、机型及播放器版本会影响实际效果。
 
-> **从测试版升级**　1.0.1 启用新的正式签名。如果系统提示签名冲突，请先保留原安装并记录配置。卸载会清除应用本地数据。
+> **升级说明**　1.0.3 与 1.0.1 正式版使用同一发布签名，可直接覆盖升级并保留配置。若从早期不同签名测试版升级遇到签名冲突，请先记录配置再处理。
 
-1. [下载正式版](https://github.com/yuxueyin/OriLab-Releases/releases/download/v1.0.1/OriLab-1.0.1-release.apk)，安装后进入 LSPosed，在「模块」中启用 OriLab。
-2. 勾选 **系统界面**（`com.android.systemui`）和 **系统界面组件**（`com.vivo.systemuiplugin`）。返回 OriLab 首页，点「作用域」检查已选应用。
-3. 需要歌词时，额外勾选「系统框架」和正在使用的音乐播放器。需要读取耳机信息时，勾选「互联中心」。[查看播放器列表](CHANGELOG.md#players)
-4. 在「功能」中开启所需项目。按页面提示重启作用域。此操作需要 Root，状态栏和导航栏会短暂消失。涉及系统框架的变更请按 LSPosed 提示重启设备。
-5. 打开音乐播放器重新播放。使用锁屏歌词时，先打开「锁屏音乐封面」和「锁屏歌词」，再点大封面控制卡左上角。
+1. [下载正式版](https://github.com/yuxueyin/OriLab-Releases/releases/download/v1.0.3/OriLab-1.0.3-release.apk)，安装后进入 LSPosed 启用 OriLab。
+2. 在作用域中选择需要生效的系统组件与播放器，返回 OriLab 首页可在「作用域」中检查状态。[查看播放器列表](CHANGELOG.md#players)
+3. 在「功能」中按需开启项目，页面右上角支持按作用域细粒度重启（系统界面、系统界面与互联中心、系统桌面、系统设置或全部作用域）。
+4. 使用锁屏歌词时，开启「锁屏音乐封面」和「锁屏歌词」后轻点大封面控制卡左上角即可切换。
 
 ## 效果预览
 
@@ -42,9 +43,9 @@
 
 ## 文件校验
 
-包名 `com.orilab` · 版本 `1.0.1 (101)` · [仓库内 APK](OriLab-1.0.1-release.apk) · [发布记录](https://github.com/yuxueyin/OriLab-Releases/releases/tag/v1.0.1)
+包名 `com.orilab` · 版本 `1.0.3 (103)` · [仓库内 APK](OriLab-1.0.3-release.apk) · [发布记录](https://github.com/yuxueyin/OriLab-Releases/releases/tag/v1.0.3)
 
-- APK SHA-256　`2d9eb0a2965abe2d9cf5ce8d6a0d2281b5f285da2e47948cc24060ad9e568b9e`
+- APK SHA-256　`d9a88d5a559e00e4acd6af03d48121f1c1d8bd2168a3f5c630a6068086427715`
 - 签名证书 SHA-256　`b00cdff0eede51147f5e9c136026896b7c291b10b4422abf56239d24a4824663`
 
 ## 联系与反馈

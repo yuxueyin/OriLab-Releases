@@ -1,34 +1,32 @@
-[中文首页](README.md) · [English](README.en.md) · [APK](https://github.com/yuxueyin/OriLab-Releases/releases/download/v1.0.1/OriLab-1.0.1-release.apk)
+[中文首页](README.md) · [English](README.en.md) · [APK](https://github.com/yuxueyin/OriLab-Releases/releases/download/v1.0.3/OriLab-1.0.3-release.apk)
 
-# OriLab 1.0.1 · 发布文案与宣传图 / Press kit
+# OriLab 1.0.3 · 发布文案与宣传图 / Press kit
 
-![OriLab 1.0.1](images/cover.png)
+![OriLab 1.0.3](images/cover.png)
 
 ## 中文短文案
 
 **把橘子系统，改造成更顺手的样子。**
 
-OriLab 1.0.1 正式版来了。常用开关收进一格，温度功耗放到时间下方。锁屏看黑胶转动，切到多任务，下一句歌词还在原子岛上。
+OriLab 1.0.3 正式版来了。新增 7 款动态取色媒体进度条、原子岛展开卡片实时歌词与同步音谱、2×1 磁贴铺满、滑块遮罩同心内缩、磁贴圆角与多色渐变遮罩、桌面自由图标/文件夹、最近任务长按进应用信息，以及系统设置 OTA 卡片更换与屏蔽旋转按钮。
 
 适用于 vivo OriginOS 7，需 Android 16 及以上、支持 API 102 的 LSPosed。<br/>
 下载与说明　https://github.com/yuxueyin/OriLab-Releases
 
 ## 酷安长文案
 
-**你的控制中心里，哪几个开关每天都要用？**
+**把日常每一屏，都调成顺手的样子。**
 
-我把最常用的开关放进一个 2×2 组合，翻页就能找到其他开关。媒体播放器留一条横排，亮度和音量滑条直接显示百分比。下拉一次，该看的、该点的都在手边。
+OriLab 1.0.3 正式版带来了自 1.0.1 以来的一次全面升级，覆盖控制中心、原子岛、锁屏、通知中心、桌面与系统设置。
 
-这就是做 OriLab 的初衷。1.0.1 正式版里，除了控制中心，还有四个每天都会遇到的地方可以改。
+- **媒体与原子岛**　新增 7 款媒体进度条样式（经典轨道、声波柱状、刻度尺、彗星拖尾、脉冲折线、图标滑块 + 尾迹、粒子流），默认同步原子岛音谱动态取色并支持实时预览；原子岛音乐展开卡片新增顶部实时歌词与右上角同步音谱；支持网易云普通歌词升级逐字与逐行扫光进度。
+- **控制中心**　新增 2×1 磁贴铺满（去除图标圆底并自动适配文字颜色）、滑块白色进度遮罩同心内缩、磁贴圆角与多色渐变遮罩颜色，搭配原有组合磁贴、自由尺寸与滑条百分比。
+- **锁屏与通知**　锁屏歌词新增多套预设与光晕封面取色等完整外观自定义；锁屏时钟玻璃效果扩展至时间与日期；适配 vivo 新版系统界面组件。
+- **桌面与系统设置**　新增桌面布局行列档位自定义、自由图标与自由文件夹、最近任务圆角/精简/长按进应用信息，以及系统设置 OTA 卡片更换与屏蔽悬浮旋转按钮。
 
-- **抬眼看时间**　第一行显示时分秒，第二行放电池温度和实时功耗。喜欢清爽一点，也可以只留下时间和常用图标。
-- **下拉看通知**　把喜欢的照片放到大时钟背后，给标题加上城市和实时天气。想让画面动起来，还能换成静音循环的视频。
-- **亮屏听音乐**　黑胶、封套、滑出碟片、水面播放器，选一款当锁屏。点一下切到滚动歌词，耳机电量也能放在旁边。
-- **切应用跟唱**　原子岛第一行唱到哪亮到哪，第二行预告下一句。开启独立显示后，进入多任务时也能继续看。
+1.0.3 与 1.0.1 使用同一正式签名，可直接覆盖升级并保留配置。
 
-在 LSPosed 中启用 OriLab，勾选「系统界面」与「系统界面组件」。使用歌词时再选「系统框架」和对应播放器。若从测试版升级遇到签名冲突，请先保留原安装并记录配置。
-
-下载　https://github.com/yuxueyin/OriLab-Releases/releases/download/v1.0.1/OriLab-1.0.1-release.apk<br/>
+下载　https://github.com/yuxueyin/OriLab-Releases/releases/download/v1.0.3/OriLab-1.0.3-release.apk<br/>
 完整更新日志　https://github.com/yuxueyin/OriLab-Releases/blob/main/CHANGELOG.md
 
 #OriLab #OriginOS #vivo #LSPosed
@@ -37,27 +35,25 @@ OriLab 1.0.1 正式版来了。常用开关收进一格，温度功耗放到时�
 
 **Make OriginOS fit the way you use your phone.**
 
-OriLab 1.0.1 is here. Group your most-used switches, put battery temperature under the clock and watch a record spin on the lock screen. Switch to Recents and follow the next lyric on Atomic Island.
+OriLab 1.0.3 is here with 7 dynamically colored media seekbar styles, live lyrics & synced spectrum on the expanded music island, full-fill 2×1 tiles, concentric slider fill inset, custom tile corners & gradient masks, resizable home icons/folders, Recents enhancements, custom OTA cards and a floating rotation button blocker.
 
 For vivo OriginOS 7, Android 16 or later and LSPosed with API 102 support.<br/>
 Download and setup　https://github.com/yuxueyin/OriLab-Releases/blob/main/README.en.md
 
 ## Full announcement
 
-**Which switches do you reach for every day?**
+**Tailor every screen you reach for each day.**
 
-Put them in one 2×2 group and swipe to reach the rest. Give your music player a single row and put brightness and volume percentages inside the sliders. Now the controls you need are right where your thumb lands.
+OriLab 1.0.3 brings a comprehensive update across Control Center, Atomic Island, Lock Screen, Notification Center, Launcher and System Settings.
 
-OriLab 1.0.1 brings that same choice to four more places on vivo OriginOS.
+- **Media & Atomic Island.** Seven seekbar styles (Classic Track, Waveform Bars, Ruler, Comet Trail, Pulse Wave, Icon Slider + Trail, Particle Stream) syncing with Atomic Island’s dynamic waveform colors, plus live lyrics and a synced audio spectrum on the expanded music card and NetEase word-level lyric upgrade.
+- **Control Center.** Full-fill 2×1 tiles with automatic label contrast, concentric inset for brightness/volume progress fills, custom tile corners and multi-stop gradient mask colors alongside grouped tiles, resizable media cards and slider readouts.
+- **Lock screen & notifications.** Full lock screen lyric appearance customization with presets and artwork-sampled glow, extended glass styling for both time and date, and compatibility updates for vivo System UI Plugin `17.0.9.51`.
+- **Launcher & System Settings.** Custom launcher grid presets, resizable icons and folders, Recents corner/cleanup/long-press app info options, custom About phone OTA cards (video/live photo/image/GIF) and hiding the floating rotation suggestion button.
 
-- **Check the time.** Keep seconds on the first line and power draw and battery temperature on the second. Prefer a quieter screen? Keep only the clock and a few essential icons.
-- **Pull down notifications.** Set a favorite photo behind the clock and add local weather to the heading. A silent looping video works too.
-- **Wake the screen.** Choose vinyl, a sleeve, a sliding disc or a floating album cover. Tap to read scrolling lyrics and check your earbuds battery nearby.
-- **Switch apps mid-song.** Follow the highlighted words on Atomic Island while the next line waits underneath. Turn on independent visibility to keep the island in view in Recents.
+Version 1.0.3 shares the same release signing key as 1.0.1 for direct in-place updates.
 
-Enable OriLab in LSPosed and select System UI and System UI Plugin. For lyrics, add System Framework and your player. If a test build has a different signature, keep it installed while you record your settings.
-
-Download　https://github.com/yuxueyin/OriLab-Releases/releases/download/v1.0.1/OriLab-1.0.1-release.apk<br/>
+Download　https://github.com/yuxueyin/OriLab-Releases/releases/download/v1.0.3/OriLab-1.0.3-release.apk<br/>
 Full changelog　https://github.com/yuxueyin/OriLab-Releases/blob/main/CHANGELOG.en.md
 
 ## 宣传图原件 / Original artwork

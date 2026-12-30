@@ -2,6 +2,48 @@
 
 # OriLab changelog
 
+## 1.0.3 · December 30, 2026
+
+[Download the APK](https://github.com/yuxueyin/OriLab-Releases/releases/download/v1.0.3/OriLab-1.0.3-release.apk) · Version code 103 · Package `com.orilab`
+
+This release brings together all new features, visual customizations and fixes since 1.0.1. It uses the same release signing key as 1.0.1 and can be installed directly over 1.0.1 while keeping existing settings.
+
+### Media seekbar styles and expanded music island
+
+- **Seven seekbar styles.** Available across Atomic Island, Notification Center and lock screen music cards: Classic Track, Waveform Bars, Ruler (Standard / Precision), Comet Trail (adjustable tail length and shimmer), Pulse Wave (adjustable amplitude and playback pulse), Icon Slider + Trail (four-point star / note / saber with size and motion controls) and Particle Stream (adjustable count and flow).
+- **Dynamic palette sync and live preview.** Waveform Bars and all five new styles automatically sync with Atomic Island’s dynamic waveform colors by default, with per-part solid or multi-stop gradient overrides and a draggable live preview.
+- **Expanded music island card.** Added live lyrics at the top (lyrics above track title and artist) and a synced top-right audio spectrum with size and X/Y offset tuning.
+
+### Lyrics upgrades
+
+- **NetEase word-level upgrade and line sweep.** Upgrades standard NetEase lyrics to word-by-word timing, and adds smooth line-timed sweep progress on Atomic Island for tracks without word timestamps.
+- **Lock screen lyrics customization.** Added Default, Soft, Bold, Minimal presets and custom controls for primary text and glow colors (with album artwork sampling), glow intensity and radius, inactive line blur and scale, live/inactive opacity hierarchy, vertical edge fade, live preview and one-tap reset.
+
+### Control Center enhancements
+
+- **Full-fill 2×1 tiles.** Off by default. When enabled, active 2×1 tiles fill the entire card without a separate icon circle and automatically adapt label and arrow contrast, working seamlessly with Tile mask colors.
+- **Slider fill inset.** Off by default. Insets the white progress fill inside brightness and volume sliders horizontally and vertically (`6 dp` default) with automatic concentric corners while keeping the outer track size unchanged, staying aligned with percentage color splits and mask colors.
+- **Tile corners.** Customize outer corner radii for tiles, cards and vertical sliders (`0` for square corners, off to follow system) with live native corner refresh.
+- **Tile mask colors.** Customize inactive mask, active mask, inactive icon and active icon colors (up to 8 colors per group, blending automatically for 2+) with gradient angle (`0°–360°`) and opacity (`%`) controls.
+
+### Launcher, Recents and System Settings
+
+- **Launcher grid, free icons and free folders.** Customize home grid column/row presets while protecting occupied cells, and long-press icons or folders to drag their handle and resize freely within available space.
+- **Recents enhancements.** Adjust Recents card corner radius (`0 dp` for square), hide app icon, app name, dropdown arrow or bottom clear button, and enable long-pressing a card to jump directly to its app info page (off by default).
+- **System Settings — OTA card.** Replace the top OriginOS card in About phone with video, vivo live photo, image or GIF from Gallery (up to 128 MB, silent motion loop) with cropping and an OriginOS 7 logo toggle.
+- **System Settings — Hide rotation button.** Off by default. Hides the floating rotation suggestion button when tilting the device.
+- **Granular scope restarts.** Scoped restart actions tailored by page (System UI, System UI & Connect Center, Launcher, System Settings, or all scopes) to avoid unnecessary reloads.
+
+### Fixes and refinements
+
+- Adapted Control Center grid, music cards and clock glass styling for vivo System UI Plugin `17.0.9.51`.
+- Extended lock screen clock glass styling to both time and date while preserving custom date opacity and non-glass text shadows.
+- Improved video error handling, first-frame preview scaling and vivo live photo companion video detection for clock backgrounds and custom media.
+- Hardened square artwork binding and recycle fallback on lock screen and notification music cards for smoother cover and lyric transitions.
+- Fixed overlap between Atomic Island lyrics and the right-side spectrum, spacing between the notification music island and clock background, stale island animations for left-sorted status icons and hidden sorted notification icons in capsule mode.
+- Fixed lock screen lyric edge-fade clipping and false duet side splitting, and restored reliable lock screen music binding and lyric transport.
+- Streamlined feature descriptions across settings pages.
+
 ## 1.0.1 · December 26, 2026
 
 [Download the APK](https://github.com/yuxueyin/OriLab-Releases/releases/download/v1.0.1/OriLab-1.0.1-release.apk) · Version code 101 · Package `com.orilab`

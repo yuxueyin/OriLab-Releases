@@ -2,8 +2,8 @@
 
 # 开源致谢 / Credits
 
-感谢以下项目的开发者。下表列出 OriLab 1.0.1 使用的主要组件。<br/>
-Thanks to the maintainers of these projects. The table lists key components used by OriLab 1.0.1.
+感谢以下项目的开发者。下表列出 OriLab 1.0.3 使用的主要组件。<br/>
+Thanks to the maintainers of these projects. The table lists key components used by OriLab 1.0.3.
 
 | 项目 / Project | 用途 / Role |
 | --- | --- |
@@ -19,8 +19,8 @@ Thanks to the maintainers of these projects. The table lists key components used
 
 Copyright (C) 2025–2026 HChenX · GNU GPL v3
 
-OriLab 1.0.1 取用 SuperLyric 的服务和播放器适配代码，为 OriLab 的歌词开关、作用域与系统界面通信调整了加载逻辑。上方链接指向所用的上游版本。<br/>
-OriLab 1.0.1 incorporates SuperLyric service and player code. The integration adapts loading to OriLab’s lyric settings, selected apps and System UI communication. The link above points to the upstream revision.
+OriLab 1.0.3 取用 SuperLyric 的服务和播放器适配代码，为 OriLab 的歌词开关、作用域与系统界面通信调整了加载逻辑。上方链接指向所用的上游版本。<br/>
+OriLab 1.0.3 incorporates SuperLyric service and player code. The integration adapts loading to OriLab’s lyric settings, selected apps and System UI communication. The link above points to the upstream revision.
 
 <details>
 <summary>SuperLyric 原始许可文本 / Original SuperLyric license text</summary>

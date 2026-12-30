@@ -4,29 +4,30 @@
 
 # OriLab for OriginOS
 
-**[Download v1.0.1 · 8.83 MiB APK](https://github.com/yuxueyin/OriLab-Releases/releases/download/v1.0.1/OriLab-1.0.1-release.apk)**　[Changelog](CHANGELOG.en.md)　[Press kit](PROMO.md)　[Report an issue](https://github.com/yuxueyin/OriLab-Releases/issues)
+**[Download v1.0.3 · 9.36 MiB APK](https://github.com/yuxueyin/OriLab-Releases/releases/download/v1.0.3/OriLab-1.0.3-release.apk)**　[Changelog](CHANGELOG.en.md)　[Press kit](PROMO.md)　[Report an issue](https://github.com/yuxueyin/OriLab-Releases/issues)
 
-Fit your favorite switches into a single tile, tuck battery temperature below the clock, and follow the next line of a song from the lock screen to Atomic Island. OriLab is an LSPosed module for vivo OriginOS. Pick the areas you want to change.
+Fit your favorite switches into a single tile, tuck battery temperature below the clock, fill active 2×1 tiles edge to edge, and follow lyrics with dynamic seekbar styles from the lock screen to Atomic Island. OriLab is an LSPosed module for vivo OriginOS across seven customizable areas.
 
 | Area | What you can do |
 | --- | --- |
-| [Control Center](images/01-control-center.png) | Group switches in a seven-in-one tile or swipe through pages. Choose a compact 2×1 or wide 4×1 player and read percentages inside brightness and volume sliders. |
+| [Control Center](images/01-control-center.png) | Group switches in seven-in-one or paged tiles, resize tiles and media cards, enable full-fill 2×1 tiles, inset slider progress fills with concentric corners, tune tile corners and gradient mask colors, and add slider percentages or header artwork. |
 | [Status bar](images/02-status-bar.png) | Show power draw and temperature below the time, stack notifications in two rows, and reorder or hide network indicators. |
-| [Notification Center](images/03-notifications.png) | Place a glass clock over a photo, GIF or video. Add your city, current weather and temperature to the heading. |
-| [Lock screen](images/04-lock-screen.png) | Choose a vinyl record, a record sleeve, a sliding disc or a floating cover with glowing frames. Switch to scrolling lyrics and add earbuds, weather or alarm widgets. |
-| [Atomic Island](images/05-atomic-island.png) | Read the current line and the next one together. Keep an active island visible when the status bar disappears in views such as Recents. |
+| [Notification Center](images/03-notifications.png) | Place a glass clock over a photo, GIF or video, add your city, current weather and temperature to the heading, and sync custom media seekbar styles. |
+| [Lock screen](images/04-lock-screen.png) | Choose a vinyl record, record sleeve, sliding disc or floating player. Extend glass styling to both time and date, personalize lock screen lyrics with presets and artwork-matched glow, and add earbuds, weather or alarm widgets. |
+| Home & Recents | Customize launcher grid presets, resize home icons and folders by dragging their handle, adjust Recents card corners, hide header items or the clear button, and long-press a recent card to open its app info. |
+| [Atomic Island](images/05-atomic-island.png) | Read dual-line lyrics with NetEase word-level upgrade and line-timed sweep progress, add live lyrics and a synced spectrum to the expanded music card, pick from 7 dynamically colored seekbar styles, and keep active islands visible independently. |
+| System Settings | Replace the OriginOS OTA card in About phone with video, live photo, image or GIF, and hide the floating rotation suggestion button. |
 
 ## Installation
 
 Designed for **vivo OriginOS 7**. The APK requires Android 16 (API 36) or later and the module needs LSPosed with **libxposed API 102** support. Features vary by device, firmware and music app version.
 
-> **Upgrading from a test build?** Version 1.0.1 uses a new release signing key. If Android reports a signature conflict, keep your current installation and record your settings first. Uninstalling clears local app data.
+> **Upgrading?** Version 1.0.3 uses the same release signing key as 1.0.1 and updates in place while preserving your settings. If updating from an older differently signed test build, record your settings first.
 
-1. [Download the signed APK](https://github.com/yuxueyin/OriLab-Releases/releases/download/v1.0.1/OriLab-1.0.1-release.apk), install it and enable OriLab under Modules in LSPosed.
-2. Select **System UI** (`com.android.systemui`) and **System UI Plugin** (`com.vivo.systemuiplugin`). Return to OriLab and open Scope on the home screen to check your selection.
-3. For lyrics, also select **System Framework** and [your music player](CHANGELOG.en.md#players). For earbuds data, select **Connect Center** (`com.vivo.connbase.connectcenter`).
-4. Enable the options you want under Features. Restart the scope when prompted. This requires root and briefly hides the status and navigation bars. Follow LSPosed’s reboot prompt for changes to System Framework.
-5. Reopen your player and start a song. For lock screen lyrics, enable the music cover and lyrics options, then tap the upper-left corner of the expanded cover’s playback card.
+1. [Download the signed APK](https://github.com/yuxueyin/OriLab-Releases/releases/download/v1.0.3/OriLab-1.0.3-release.apk), install it and enable OriLab in LSPosed.
+2. Select the target system packages and [music players](CHANGELOG.en.md#players) you need, then check your scope status on the OriLab home dashboard.
+3. Turn on desired options under Features. The top-right restart menu supports per-area scope restarts (System UI, System UI & Connect Center, Launcher, System Settings, or all scopes).
+4. For lock screen lyrics, enable the music cover and lyrics options, then tap the upper-left corner of the expanded cover’s playback card.
 
 ## Gallery
 
@@ -42,9 +43,9 @@ Select a poster to see it at full size. The original artwork is in Chinese.
 
 ## Verify the download
 
-Package `com.orilab` · Version `1.0.1 (101)` · [Repository copy](OriLab-1.0.1-release.apk) · [Release page](https://github.com/yuxueyin/OriLab-Releases/releases/tag/v1.0.1)
+Package `com.orilab` · Version `1.0.3 (103)` · [Repository copy](OriLab-1.0.3-release.apk) · [Release page](https://github.com/yuxueyin/OriLab-Releases/releases/tag/v1.0.3)
 
-- APK SHA-256　`2d9eb0a2965abe2d9cf5ce8d6a0d2281b5f285da2e47948cc24060ad9e568b9e`
+- APK SHA-256　`d9a88d5a559e00e4acd6af03d48121f1c1d8bd2168a3f5c630a6068086427715`
 - Signing certificate SHA-256　`b00cdff0eede51147f5e9c136026896b7c291b10b4422abf56239d24a4824663`
 
 ## Contact and support
